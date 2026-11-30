@@ -17,9 +17,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a master's student at the Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences, and received my bachelor's degree from Hunan University of Arts and Science.
+Hello! I am Jianhao Zhang (章建豪), a master’s student in Artificial Intelligence at the Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences (UCAS), under the supervision of Professor [Ou Wu](https://www.scholat.com/wuou). I received my bachelor's degree from Hunan University of Arts and Science.
 
-My research interests include LLM post-training, agentic reinforcement learning, and recursive self-improvement (RSI), with a focus on developing more capable, reliable, and self-improving large language models.
+My research interests include **LLM post-training, agentic reinforcement learning, and recursive self-improvement (RSI)**, with a focus on developing more capable, reliable, and self-improving large language models.
 
 I have published 6 papers at the top international AI conferences such as NeurIPS, ICLR, ACL, and EMNLP. I also interned at ByteDance from June to October 2026.
 
