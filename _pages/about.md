@@ -122,7 +122,7 @@ Xinrui Chen, Xu Cao, **Jianhao Zhang**, Pinlong Zhao, Di Gao, Ou Wu<sup>†</sup
 
 [Robust OOD detection via perturbation-semantic duality with stable perturbation optimization](https://www.sciencedirect.com/science/article/pii/S0031320326024921)
 
-Xu Cao<sup>*</sup>, Qing Liu<sup>*</sup>, Lei Ma, Yingjun Deng, **Jianhao Zhang**, Ou Wu a<sup>†</sup>
+Xu Cao<sup>*</sup>, Qing Liu<sup>*</sup>, Lei Ma, Yingjun Deng, **Jianhao Zhang**, Ou Wu<sup>†</sup>
 
 <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - Proposed PSD, a post-hoc OOD detection framework that jointly models perturbation-induced score and semantic shifts, integrating stabilized log-score optimization, constrained perturbations, CVaR aggregation, and adaptive termination to mitigate adversarial artifacts and hyperparameter sensitivity without model retraining.
