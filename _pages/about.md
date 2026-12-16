@@ -28,6 +28,7 @@ I have published 6 papers at the top international AI conferences such as NeurIP
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Robust OOD detection via perturbation-semantic duality with stable perturbation optimization is accepted by Pattern Recognition.
 - *2026.09*: &nbsp;🎉🎉 NADS: Navigator-Guided Data Selection for Mitigating Catastrophic Forgetting in Fine-Tuning is accepted by NeurIPS 2026.
 - *2026.08*: &nbsp;🎉🎉 LLM Fine-tuning with an Unconstrained Fine-tuned Teacher is accepted by EMNLP 2026.
 - *2026.08*: &nbsp;🎉🎉 Two to Tango: Coupled Task-Reference Selection for Safe LLM Fine-tuning is accepted by EMNLP 2026.
@@ -112,6 +113,19 @@ Xinrui Chen, Xu Cao, **Jianhao Zhang**, Pinlong Zhao, Di Gao, Ou Wu<sup>†</sup
 
 [**Project**](https://github.com/ChnIRuI/PoRT_LLM_Unlearning) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - Proposed **PoRT**, a parameter-free LLM unlearning framework integrating in-context prompt cleaning, confidence-aware post-judgment, and selective multi-round thinking to defend against adversarial attacks and improve unlearning robustness while preserving general model utility.
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Pattern Recognition (CCF B)</div><img src='images/psd.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Robust OOD detection via perturbation-semantic duality with stable perturbation optimization](https://www.sciencedirect.com/science/article/pii/S0031320326024921)
+
+Xu Cao<sup>*</sup>, Qing Liu<sup>*</sup>, Lei Ma, Yingjun Deng, **Jianhao Zhang**, Ou Wu a<sup>†</sup>
+
+<strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- Proposed PSD, a post-hoc OOD detection framework that jointly models perturbation-induced score and semantic shifts, integrating stabilized log-score optimization, constrained perturbations, CVaR aggregation, and adaptive termination to mitigate adversarial artifacts and hyperparameter sensitivity without model retraining.
 </div>
 </div>
 
